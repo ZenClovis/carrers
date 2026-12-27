@@ -1,0 +1,38 @@
+====================================================================
+COLORED CHAT TITLES - CARRERS MOD
+====================================================================
+
+1. HOW IT WORKS FOR PLAYERS
+--------------------------------------------------------------------
+- As soon as a player holds at least one job, their colored title
+  prefix is automatically displayed before their name in global chat.
+  Example: [Miner Lvl.12] <ZenClovis> Hello everyone!
+
+- If a player holds multiple jobs simultaneously, they can choose
+  which one appears in chat:
+  1. Open the menu with /carrers
+  2. Go to the "My Stats" tab
+  3. Click the "Set chat title" button next to the desired job.
+
+- If a player leaves the job currently used as their title, the system
+  automatically switches to another active job (or removes the prefix
+  if they have no remaining jobs).
+
+2. ADMINISTRATOR CONFIGURATION (config.lua)
+--------------------------------------------------------------------
+In config.lua, under the chat_titles section:
+
+  chat_titles = {
+      enabled = true,          -- Set to false to disable chat titles
+      format = "[%s] <%s> %s", -- Format: [Title] <Player> Message
+  },
+
+3. CUSTOMIZING COLORS AND TITLE NAMES
+--------------------------------------------------------------------
+- In-game (Admin): Open /carrers -> "Admin Config" tab (when no other
+  players are online), select the job, enter a new hex color
+  (e.g., #00FFAA), and click "Save settings".
+
+- In jobs_data.lua: Each job defines:
+  title = S("Mineur"),   -- Prefix label
+  color = "#55FFFF",     -- Hexadecimal color (#RRGGBB)

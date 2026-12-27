@@ -1,0 +1,51 @@
+====================================================================
+RÉFÉRENTIEL DES ACTIONS SUPPORTÉES - MOD CARRERS
+====================================================================
+
+Chaque métier dans jobs_data.lua utilise une table "actions" composée
+de catégories d'actions et d'identifiants de blocs/objets/créatures.
+Le mot-clé "any" permet de rémunérer n'importe quelle cible de la catégorie.
+
+1. ACTIONS DE BASE (BLOCS & INVENTAIRE)
+--------------------------------------------------------------------
+Break      : Casser un bloc naturel (ex: "mcl_core:stone", "mcl_core:stone_with_diamond").
+             Note : Les blocs posés par un joueur sont ignorés (anti-triche).
+Place      : Poser un bloc (ex: "mcl_core:brick_block", "mcl_trees:sapling_oak").
+Craft      : Fabriquer un objet dans la grille de craft (ex: "mcl_tools:pick_iron").
+Eat        : Manger un aliment (ex: "mcl_farming:bread", "mcl_core:apple_gold").
+Explore    : Découvrir un nouveau secteur (32x32 blocs) -> cible : "new_chunk".
+
+2. COMBAT & JOUEURS
+--------------------------------------------------------------------
+Kill       : Tuer une créature ou un joueur (ex: "mobs_mc:zombie", "mobs_mc:enderdragon", "player").
+CustomKill : Éliminer un joueur exerçant un métier -> cible : "default_player".
+
+3. MÉCANIQUES AVANCÉES MINECLONIA / VOXELIBRE
+--------------------------------------------------------------------
+TNTBreak   : Détruire des blocs à l'aide de TNT (ex: "mcl_core:stone", "mcl_nether:netherrack").
+Fishing    : Pêcher un poisson ou trésor (ex: "mcl_fishing:fish_raw", "mcl_fishing:salmon_raw").
+Smelt      : Récupérer un lingot/objet fondu dans un four (ex: "mcl_core:iron_ingot").
+Bake       : Récupérer un aliment cuit au fumoir ou au four (ex: "mcl_fishing:fish_cooked").
+Brew       : Récupérer une potion préparée dans un alambic -> cible : "any" ou nom potion.
+Enchant    : Enchanter un objet sur une table d'enchantement -> cible : nom objet, slot, ou "any".
+Repair     : Réparer ou renommer un objet sur une enclume -> cible : "any" ou nom objet.
+Breed      : Nourrir deux animaux pour les reproduire (ex: "mobs_mc:cow", "mobs_mc:sheep").
+Tame       : Apprivoiser un animal (ex: "mobs_mc:wolf", "mobs_mc:cat", "mobs_mc:horse").
+Milk       : Traire une vache avec un seau vide -> cible : "mobs_mc:cow".
+Shear      : Tondre un mouton aux cisailles -> cible globale "mobs_mc:sheep" ou par couleur :
+             "mobs_mc:sheep_white", "mobs_mc:sheep_pink", "mobs_mc:sheep_blue", etc.
+Dye        : Teindre une armure en cuir -> cible : "any" ou nom de l'armure.
+VTrade     : Conclure un échange commercial avec un villageois -> cible : "any".
+Collect    : Récolter du miel, du compost ou des baies sucrées :
+             "mcl_beehives:beehive", "mcl_composter:composter", "mcl_farming:sweet_berry_bush_3".
+StripLogs  : Écorcer une bûche avec une hache (ex: "mcl_trees:stripped_oak").
+
+4. OPTIONS PAR ACTION DANS JOBS_DATA.LUA
+--------------------------------------------------------------------
+- xp        : Points d'expérience gagnés (nombre positif) ou perdus (nombre négatif).
+- money     : Monnaie gagnée (nombre positif) ou amende retirée (nombre négatif).
+- min_level : (Optionnel) Niveau minimum requis dans ce métier pour débloquer l'action.
+- exclusive : (Optionnel, true/false) Si réglé sur true, seuls les
+              joueurs exerçant ce métier (et ayant le niveau requis)
+              peuvent exécuter cette action (miner le bloc, crafter
+              l'objet, ouvrir la table d'enchantement, etc.).

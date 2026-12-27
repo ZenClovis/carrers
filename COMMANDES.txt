@@ -1,0 +1,111 @@
+====================================================================
+GUIDE DES COMMANDES - MOD CARRERS
+====================================================================
+
+1. COMMANDES JOUEURS
+--------------------------------------------------------------------
+/carrers
+  Ouvre l'interface graphique principale (Métiers, Stats, Classements).
+
+/carrers help
+  Affiche le résumé des commandes disponibles dans le chat.
+
+/carrers join <métier>
+  Rejoint un métier et distribue son pack de démarrage (1ère fois).
+  Exemple : /carrers join mineur
+
+/carrers leave <métier>
+  Quitte un métier actif (conserve le solde bancaire).
+  Exemple : /carrers leave mineur
+
+/carrers info <métier>
+  Affiche dans le chat la description, le niveau max, le pack de
+  démarrage et le détail des gains (XP, argent, niveau requis) de
+  chaque action du métier.
+  Exemple : /carrers info mineur
+
+/carrers stats
+  Ouvre directement l'onglet "Mes Stats" et l'outil de conversion.
+
+/carrers top [métier]
+  Ouvre le classement Top 10 des joueurs pour le métier indiqué.
+  Exemple : /carrers top chasseur
+
+/carrers convert <montant>
+  Convertit le montant indiqué (en monnaie interne Carrers) vers la
+  monnaie externe configurée (ex: Emerald Bank, My Money, Currency).
+  Exemple : /carrers convert 500
+
+Identifiants des 12 métiers par défaut :
+  mineur, bucheron, terrassier, fermier, chasseur, pecheur,
+  forgeron, enchanteur, alchimiste, constructeur, artisan, explorateur
+
+--------------------------------------------------------------------
+2. COMMANDES ADMINISTRATEURS (Privilège : carrers_admin)
+--------------------------------------------------------------------
+Donner les droits modo : /grant <joueur> carrers_admin
+
+/carrers admin
+  Ouvre l'onglet "Admin Config" et le classement des soldes.
+
+/carrers admin setreward <métier> <Action> <bloc/objet> <xp> <argent>
+  Modifie ou ajoute en direct la récompense (ou amende) d'une action.
+  Exemple : /carrers admin setreward mineur Break mcl_core:stone 2 1
+
+/carrers admin addxp <joueur> <métier> <montant>
+  Ajoute des points d'XP à un joueur (avec montée de niveau auto).
+  Exemple : /carrers admin addxp ZenClovis mineur 500
+
+/carrers admin removexp <joueur> <métier> <montant>
+  Retire des points d'XP à un joueur (sans affecter sa monnaie).
+  Exemple : /carrers admin removexp ZenClovis mineur 150
+
+/carrers admin setlevel <joueur> <métier> <niveau>
+  Fixe directement le niveau exact d'un joueur (remet l'XP à 0).
+  Exemple : /carrers admin setlevel ZenClovis mineur 25
+
+/carrers admin setxpcurve <métier> fixed <montant>
+  Définit un palier d'XP fixe identique pour chaque niveau du métier.
+  Exemple : /carrers admin setxpcurve bucheron fixed 200
+
+/carrers admin setxpcurve <métier> formula <base> <exposant>
+  Définit une courbe d'XP exponentielle : base * (niveau ^ exposant).
+  Exemple : /carrers admin setxpcurve mineur formula 120 1.4
+
+/carrers admin freeze <joueur> <minutes>
+  Bloque les gains d'XP et d'argent d'un joueur pendant X minutes.
+  Mettre 0 pour débloquer immédiatement.
+  Exemple : /carrers admin freeze ZenClovis 30
+
+/carrers admin givemoney <joueur> <montant> <motif>
+  Ajoute de l'argent au compte Carrers du joueur (motif obligatoire,
+  enregistré dans le journal debug.txt).
+  Exemple : /carrers admin givemoney ZenClovis 250 Prime événement
+
+/carrers admin takemoney <joueur> <montant> <motif>
+  Retire de l'argent au compte Carrers du joueur (motif obligatoire,
+  enregistré dans le journal debug.txt).
+  Exemple : /carrers admin takemoney ZenClovis 100 Amende règlement
+
+/carrers admin resetpack <joueur> <métier|all>
+  Réinitialise le droit au pack de démarrage pour un métier ou tous.
+  Exemple : /carrers admin resetpack ZenClovis mineur
+
+/carrers admin topmoney
+  Affiche dans le chat la liste complète des joueurs classés par
+  solde décroissant.
+
+--------------------------------------------------------------------
+3. PRIVILÈGE DE MODÉRATION : carrers_modo
+--------------------------------------------------------------------
+Donner les droits modo : /grant <joueur> carrers_modo
+
+- /carrers modo freeze <joueur> <minutes> <motif obligatoire>
+
+- /carrers modo removexp <joueur> <métier> <montant> <motif obligatoire>
+
+- /carrers modo takemoney <joueur> <montant> <motif obligatoire>
+
+- /carrers modo topmoney
+
+

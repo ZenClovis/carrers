@@ -1,0 +1,41 @@
+====================================================================
+GUIDE DES PANCARTES INTERACTIVES - MOD CARRERS
+====================================================================
+
+Compatible avec toutes les pancartes de Mineclonia et VoxeLibre.
+L'activation se fait par CLIC DROIT (ou clic gauche en survie).
+Une fois configurée avec [Carrers], le clic droit exécute l'action
+sans rouvrir l'éditeur de texte.
+
+1. FORMAT GÉNÉRAL (3 LIGNES)
+--------------------------------------------------------------------
+Ligne 1 : [Carrers]
+Ligne 2 : <action>
+Ligne 3 : <identifiant_du_métier> (selon l'action)
+
+(La casse majuscule/minuscule n'a pas d'importance sur les lignes).
+
+2. EXEMPLES DE PANCARTES
+--------------------------------------------------------------------
+A. Rejoindre un métier :
+   Ligne 1 : [Carrers]
+   Ligne 2 : join
+   Ligne 3 : mineur
+
+B. Quitter un métier :
+   Ligne 1 : [Carrers]
+   Ligne 2 : leave
+   Ligne 3 : mineur
+
+C. Afficher le Top 10 d'un métier :
+   Ligne 1 : [Carrers]
+   Ligne 2 : top
+   Ligne 3 : chasseur
+
+D. Ouvrir ses statistiques personnelles :
+   Ligne 1 : [Carrers]
+   Ligne 2 : stats
+
+E. Ouvrir le menu général des métiers :
+   Ligne 1 : [Carrers]
+   Ligne 2 : menu

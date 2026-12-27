@@ -1,0 +1,199 @@
+Liste des identifiants compatibles par action (jobs_data.lua)
+
+Note : L'identifiant générique "any" fonctionne dans toutes les actions ci-dessous 
+pour tarifer n'importe quel objet non listé individuellement.
+
+Bake (Cuisson d'aliments — four, haut-fourneau et fumoir)
+
+• Inclus : Tout objet contenant cooked, bread ou baked, ou cuit dans un fumoir (mcl_smoker).
+• Exemples : mcl_fishing:fish_cooked, mcl_fishing:salmon_cooked, mcl_mobitems:cooked_beef, 
+mcl_mobitems:cooked_porkchop, mcl_mobitems:cooked_mutton, mcl_mobitems:cooked_chicken, 
+mcl_mobitems:cooked_rabbit, mcl_farming:potato_item_baked, mcl_core:dried_kelp.
+
+Break (Cassage de blocs et récoltes)
+
+• Inclus : Tous les blocs et plantes cassés à la main ou à l'outil (hors blocs posés 
+par un joueur si l'anti-triche est actif).
+• Exemples :
+	• Minerais & Pierres : mcl_core:stone, mcl_core:deepslate, mcl_core:granite, 
+	mcl_core:diorite, mcl_core:andesite, mcl_core:obsidian, mcl_core:stone_with_coal, 
+	mcl_core:stone_with_iron, mcl_core:stone_with_gold, mcl_core:stone_with_diamond, 
+	mcl_core:stone_with_emerald, mcl_core:stone_with_lapis, mcl_core:stone_with_redstone, 
+	mcl_nether:quartz_ore, mcl_nether:ancient_debris.
+	• Bois & Terres : mcl_core:tree, mcl_core:darktree, mcl_core:birchtree, mcl_core:jungletree, 
+	mcl_core:sprucetree, mcl_core:acaciatree, mcl_crimson:crimson_hyphae, 
+	mcl_crimson:warped_hyphae, mcl_core:dirt, mcl_core:dirt_with_grass, mcl_core:sand, 
+	mcl_core:gravel, mcl_core:clay.
+	• Cultures mûres : mcl_farming:wheat, mcl_farming:carrot, mcl_farming:potato, 
+	mcl_farming:beetroot, mcl_farming:pumpkin, mcl_farming:melon, mcl_nether:nether_wart_3, 
+	mcl_cocoas:cocoa_3, mcl_core:reeds.
+
+Breed (Reproduction des animaux)
+
+• Inclus : Tous les animaux nourris pour entrer en reproduction (breed_interact / horny).
+• Exemples : mobs_mc:cow, mobs_mc:mooshroom, mobs_mc:sheep, mobs_mc:pig, mobs_mc:chicken, 
+mobs_mc:rabbit, mobs_mc:horse, mobs_mc:donkey, mobs_mc:wolf, mobs_mc:cat, mobs_mc:ocelot, 
+mobs_mc:llama, mobs_mc:axolotl, mobs_mc:goat, mobs_mc:hoglin, mobs_mc:strider.
+
+Brew (Alchimie — Alambic)
+
+• Inclus : Potions retirées des 3 emplacements inférieurs de l'alambic (mcl_brewing:stand).
+• Exemples : mcl_potions:water, mcl_potions:awkward, mcl_potions:healing, mcl_potions:healing_2, 
+mcl_potions:healing_splash, mcl_potions:healing_lingering, mcl_potions:swiftness, 
+mcl_potions:strength, mcl_potions:regeneration, mcl_potions:fire_resistance, 
+mcl_potions:night_vision, mcl_potions:water_breathing, mcl_potions:invisibility, 
+mcl_potions:leaping, mcl_potions:poison, mcl_potions:harming, mcl_potions:weakness, 
+mcl_potions:slowness.
+
+Collect (Récolte sans casser le bloc)
+
+• Inclus : Ruches, nids d'abeilles, composteurs et buissons à baies sucrées.
+• Identifiants exacts : mcl_beehives:beehive (Mineclonia), mcl_beehives:bee_nest (Mineclonia), 
+mcl_composters:composter, mcl_farming:sweet_berry_bush_2, mcl_farming:sweet_berry_bush_3.
+
+Craft (Fabrication dans l'établi 3×3 ou la grille 2×2)
+
+• Inclus : Tout objet ou bloc fabriqué (avec prise en charge du Shift-Clic).
+• Exemples : mcl_chests:chest, mcl_books:bookshelf, mcl_tools:pick_iron, mcl_tools:pick_diamond, 
+mcl_tools:sword_diamond, mcl_armor:chestplate_diamond, mcl_core:stick, mcl_torches:torch, 
+mcl_furnaces:furnace, mcl_crafting_table:crafting_table, mcl_beds:bed_red_bottom, mcl_bows:bow, 
+mcl_bows:arrow.
+
+CustomKill (PvP — Élimination d'un joueur exerçant un métier)
+
+• Inclus : Déclenché automatiquement lorsqu'un joueur tue un autre joueur ayant au moins un métier actif.
+• Identifiant unique : "default_player".
+
+Dye (Teinture dans l'établi)
+
+• Inclus : Tout objet fabriqué avec une teinture (mcl_dye:*) dans la grille de craft.
+• Exemples : mcl_wool:red, mcl_wool:blue, mcl_wool:green (toutes les 16 couleurs), 
+mcl_armor:helmet_leather, mcl_armor:chestplate_leather, mcl_armor:leggings_leather, 
+mcl_armor:boots_leather, mcl_beds:bed_blue_bottom, mcl_core:glass_red, 
+mcl_banners:banner_item_white.
+
+Eat (Consommation de nourriture)
+
+• Inclus : Tout aliment ou potion buvable/mangeable.
+• Exemples : mcl_farming:bread, mcl_core:apple, mcl_core:apple_gold, mcl_fishing:fish_cooked, 
+mcl_mobitems:cooked_beef, mcl_farming:pumpkin_pie, mcl_farming:cookie, mcl_mushrooms:mushroom_stew.
+
+Enchant (Table d'enchantement & Fusion livre enchanté à l'enclume)
+
+• Inclus :
+	• Par emplacement de table : "slot_1", "slot_2", "slot_3".
+	• Par objet (sans suffixe _enchanted) : mcl_books:book, mcl_tools:pick_diamond, 
+	mcl_tools:sword_diamond, mcl_tools:axe_diamond, mcl_tools:shovel_diamond, 
+	mcl_armor:helmet_diamond, mcl_armor:chestplate_diamond, mcl_armor:leggings_diamond, 
+	mcl_armor:boots_diamond, mcl_bows:bow, mcl_fishing:fishing_rod.
+
+Explore (Exploration de nouveaux tronçons 32×32)
+
+• Inclus : Déclenché automatiquement à chaque découverte d'un nouveau chunk (32 × 32 blocs).
+• Identifiant unique : "new_chunk".
+
+Fishing (Pêche à la ligne)
+
+• Inclus : Tout poisson, trésor ou déchet remonté.
+• Exemples : mcl_fishing:fish_raw, mcl_fishing:salmon_raw, mcl_fishing:clownfish_raw, 
+mcl_fishing:pufferfish_raw, mcl_books:book, mcl_bows:bow, mcl_fishing:fishing_rod, 
+mcl_mobs:nametag, mcl_mobitems:saddle, mcl_flowers:waterlily, mcl_mobitems:nautilus_shell, 
+mcl_core:bowl, mcl_mobitems:leather.
+
+Kill (Chasse et combat contre les créatures & joueurs)
+
+• Inclus : Toutes les entités mobs_mc:* et les joueurs ("player").
+• Exemples : mobs_mc:zombie, mobs_mc:baby_zombie, mobs_mc:husk, mobs_mc:drowned, 
+mobs_mc:skeleton, mobs_mc:stray, mobs_mc:wither_skeleton, mobs_mc:creeper, 
+mobs_mc:spider, mobs_mc:cave_spider, mobs_mc:enderman, mobs_mc:witch, mobs_mc:slime_big, 
+mobs_mc:magma_cube_big, mobs_mc:blaze, mobs_mc:ghast, mobs_mc:pillager, mobs_mc:vindicator, 
+mobs_mc:evoker, mobs_mc:ravager, mobs_mc:warden (Mineclonia), mobs_mc:wither, 
+mobs_mc:enderdragon, mobs_mc:cow, mobs_mc:pig, mobs_mc:sheep, mobs_mc:chicken, "player".
+
+Milk (Traite des vaches)
+
+• Inclus : Traite d'une vache ou champimeuh avec un seau vide.
+• Identifiants exacts : mobs_mc:cow, mobs_mc:mooshroom.
+
+Place (Pose de blocs et plantation)
+
+• Inclus : Tout bloc ou graine posé au sol.
+• Exemples : mcl_core:cobble, mcl_core:stonebrick, mcl_core:wood, mcl_core:glass, 
+mcl_core:brick_block, mcl_chests:chest_small (Mineclonia), mcl_chests:chest (VoxeLibre), 
+mcl_farming:wheat_1, mcl_farming:carrot_1, mcl_farming:potato_1, mcl_farming:beetroot_1, 
+mcl_trees:sapling_oak.
+
+Repair (Réparation à l'enclume)
+
+• Inclus : Outil ou armure réparé sur l'enclume (mcl_anvils:anvil) avec un second outil 
+ou un matériau (hors simple renommage et hors fusion avec livre enchanté).
+• Exemples : mcl_tools:pick_iron, mcl_tools:pick_diamond, mcl_tools:sword_diamond, 
+mcl_armor:chestplate_iron, mcl_armor:chestplate_diamond, mcl_shields:shield, mcl_bows:bow.
+
+Shear (Tonte des moutons)
+
+• Inclus : Tonte des moutons avec des cisailles, par couleur ou générique.
+• Identifiants exacts : mobs_mc:sheep (générique) ou mobs_mc:sheep_white, 
+mobs_mc:sheep_black, mobs_mc:sheep_grey, mobs_mc:sheep_silver, mobs_mc:sheep_brown, 
+mobs_mc:sheep_red, mobs_mc:sheep_orange, mobs_mc:sheep_yellow, mobs_mc:sheep_lime, 
+mobs_mc:sheep_green, mobs_mc:sheep_cyan, mobs_mc:sheep_light_blue, mobs_mc:sheep_blue, 
+mobs_mc:sheep_purple, mobs_mc:sheep_magenta, mobs_mc:sheep_pink.
+
+Smelt (Fonderie — Four et Haut-fourneau)
+
+• Inclus : Tout objet non alimentaire fondu dans un four (mcl_furnaces:furnace) 
+ou un haut-fourneau (mcl_blast_furnace:blast_furnace).
+• Exemples : mcl_core:iron_ingot, mcl_core:gold_ingot, mcl_copper:copper_ingot, 
+mcl_nether:netherite_scrap, mcl_core:glass, mcl_core:stone, mcl_core:brick, 
+mcl_core:charcoal, mcl_dye:green.
+
+StripLog (Écorçage des bûches à la hache)
+
+• Inclus : Clic droit avec une hache sur une bûche brute (mcl_core:tree, 
+mcl_core:birchtree, mcl_core:darktree, mcl_core:sprucetree, mcl_core:jungletree, 
+mcl_core:acaciatree, mcl_crimson:crimson_hyphae, mcl_crimson:warped_hyphae).
+
+Tame (Apprivoisement des animaux et montures)
+
+• Inclus : Animaux apprivoisés par nourriture (feed_tame) ou en montant dessus (just_tame).
+• Exemples : mobs_mc:wolf, mobs_mc:cat, mobs_mc:ocelot, mobs_mc:parrot, 
+mobs_mc:horse, mobs_mc:donkey, mobs_mc:mule, mobs_mc:llama, mobs_mc:axolotl.
+
+TNTBreak (Destruction de blocs par explosion de TNT)
+
+• Inclus : Tout bloc solide détruit dans le rayon d'une TNT allumée (mcl_tnt:tnt).
+• Exemples : mcl_core:stone, mcl_core:deepslate, mcl_core:dirt, mcl_core:sand, 
+mcl_netherrack:netherrack, mcl_end:end_stone.
+
+VTrade (Commerce avec les villageois)
+
+• Inclus : Tout objet acheté dans la case de sortie d'un villageois (mobs_mc:villager 
+ayant une profession).
+• Exemples : mcl_core:emerald, mcl_farming:bread, mcl_enchanting:book_enchanted, 
+mcl_armor:chestplate_diamond_enchanted, mcl_tools:pick_diamond_enchanted, mcl_mobs:nametag.
+
+2. Ce qui n'est PAS pris en compte (à savoir pour jobs_data.lua)
+
+• Actions volontairement exclues (anti-triche) :
+	• Renommer un objet à l'enclume sans le réparer ni l'enchanter.
+	• Casser un bloc que l'on vient soi-même de poser (anti_exploit_placed_blocks = true).
+	• Jeter et ramasser un objet au sol (poissons, lingots, objets enchantés).
+	• Les explosions de Creepers, Ghasts ou lits dans le Nether (seul le bloc mcl_tnt:tnt allumé crédite TNTBreak).
+• Mécaniques non branchées actuellement :
+	• Le tailleur de pierre (mcl_stonecutter), le métier à tisser (mcl_loom) 
+	et la meule (mcl_grindstone) (seuls l'établi 2×2 / 3×3 et l'enclume sont branchés).
+	• La cuisson sur un feu de camp (mcl_campfires) (seuls le four, le haut-fourneau 
+	et le fumoir sont branchés).
+	• Les marchands ambulants (mobs_mc:wandering_trader) (seuls les villageois 
+	mobs_mc:villager sont branchés sur VTrade).
+	• Les mods externes tiers (ex. technic, moreores, mobs_animal) ne sont pas 
+	détectés pour Kill s'ils n'ont pas le préfixe mobs_mc:, mais leurs blocs 
+	fonctionnent automatiquement dans Break, Place et Craft.
+• Différences notables entre Mineclonia et VoxeLibre :
+	• Ruches et abeilles (mcl_beehives:*, mobs_mc:bee), Warden (mobs_mc:warden) 
+	et bougies / améthyste : présents dans Mineclonia récent, absents dans VoxeLibre 0.92.4 
+	(le mod les ignore sans erreur sur VoxeLibre).
+	• Dimensions (Nether / End) : Aucune restriction de monde n'est appliquée ; les blocs 
+	et créatures du Nether (mcl_nether:*, mobs_mc:blaze, mobs_mc:ghast) et de l'End (mcl_end:*, 
+	mobs_mc:enderman, mobs_mc:enderdragon) créditent exactement comme dans l'Overworld dès lors 
+	qu'ils sont listés dans jobs_data.lua.

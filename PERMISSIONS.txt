@@ -1,0 +1,49 @@
+====================================================================
+PERMISSIONS ET PRIVILÈGES - MOD CARRERS
+====================================================================
+
+1. PRIVILÈGES JOUEURS (PAR DÉFAUT)
+--------------------------------------------------------------------
+Aucun privilège spécial n'est requis pour les actions courantes :
+- Utiliser la commande /carrers et son interface graphique (GUI).
+- Rejoindre ou quitter un métier standard (jusqu'à la limite fixée).
+- Consulter ses statistiques, les classements et les infos métiers.
+- Convertir son solde interne vers la monnaie externe du serveur.
+- Utiliser les pancartes interactives [Carrers].
+
+2. PRIVILÈGE D'ADMINISTRATION : carrers_admin
+--------------------------------------------------------------------
+Ce privilège donne un accès complet à la gestion du mod en jeu :
+- Accès à l'onglet "Admin Config" dans l'interface /carrers.
+- Consultation du classement des comptes bancaires (Top Riches).
+- Exécution de toutes les commandes /carrers admin ...
+- Attribué automatiquement en mode Solo (singleplayer).
+
+Commandes Luanti pour gérer ce privilège :
+- Donner les droits admin : /grant <joueur> carrers_admin
+- Retirer les droits admin : /revoke <joueur> carrers_admin
+
+3. RESTREINDRE UN MÉTIER À UN PRIVILÈGE (EX: VIP / MÉTIER SPÉCIAL)
+--------------------------------------------------------------------
+Dans le fichier jobs_data.lua, chaque métier possède un champ optionnel
+"permission". Par défaut, il est réglé sur nil (ouvert à tous).
+
+Exemple pour réserver un métier au privilège "vip" :
+  permission = "vip",
+
+Le joueur devra posséder ce privilège (/grant <joueur> vip) pour pouvoir
+rejoindre le métier via commande, interface graphique ou pancarte.
+
+4. PRIVILÈGE DE MODÉRATION : carrers_modo
+--------------------------------------------------------------------
+Ce privilège intermédiaire est destiné aux modérateurs du serveur.
+Donner les droits modo : /grant <joueur> carrers_modo
+
+Commandes accessibles avec carrers_modo (motif obligatoire + log) :
+- /carrers modo freeze <joueur> <minutes> <motif>
+- /carrers modo removexp <joueur> <métier> <montant> <motif>
+- /carrers modo takemoney <joueur> <montant> <motif>
+- /carrers modo topmoney
+
+(Les administrateurs avec carrers_admin peuvent utiliser aussi bien
+le préfixe /carrers modo que /carrers admin).

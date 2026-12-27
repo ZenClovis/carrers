@@ -1,0 +1,50 @@
+====================================================================
+SUPPORTED ACTIONS REFERENCE - CARRERS MOD
+====================================================================
+
+Each job in jobs_data.lua uses an "actions" table composed of action
+categories and node/item/entity identifiers.
+The "any" keyword allows rewarding any target within that category.
+
+1. BASIC ACTIONS (NODES & INVENTORY)
+--------------------------------------------------------------------
+Break      : Break a natural node (e.g., "mcl_core:stone", "mcl_core:stone_with_diamond").
+             Note: Player-placed blocks are ignored (anti-exploit).
+Place      : Place a node (e.g., "mcl_core:brick_block", "mcl_trees:sapling_oak").
+Craft      : Craft an item in the crafting grid (e.g., "mcl_tools:pick_iron").
+Eat        : Eat a food item (e.g., "mcl_farming:bread", "mcl_core:apple_gold").
+Explore    : Discover a new map chunk (32x32 nodes) -> target: "new_chunk".
+
+2. COMBAT & PLAYERS
+--------------------------------------------------------------------
+Kill       : Kill a creature or player (e.g., "mobs_mc:zombie", "mobs_mc:enderdragon", "player").
+CustomKill : Eliminate a player who holds an active job -> target: "default_player".
+
+3. ADVANCED MECHANICS (MINECLONIA / VOXELIBRE)
+--------------------------------------------------------------------
+TNTBreak   : Destroy blocks using TNT (e.g., "mcl_core:stone", "mcl_nether:netherrack").
+Fishing    : Catch a fish or treasure (e.g., "mcl_fishing:fish_raw", "mcl_fishing:salmon_raw").
+Smelt      : Take a smelted ingot/item from a furnace (e.g., "mcl_core:iron_ingot").
+Bake       : Take cooked food from a smoker or furnace (e.g., "mcl_fishing:fish_cooked").
+Brew       : Take a brewed potion from a brewing stand -> target: "any" or potion name.
+Enchant    : Enchant an item on an enchanting table -> target: item name, slot, or "any".
+Repair     : Repair or rename an item on an anvil -> target: "any" or item name.
+Breed      : Feed two animals to breed them (e.g., "mobs_mc:cow", "mobs_mc:sheep").
+Tame       : Tame an animal (e.g., "mobs_mc:wolf", "mobs_mc:cat", "mobs_mc:horse").
+Milk       : Milk a cow using an empty bucket -> target: "mobs_mc:cow".
+Shear      : Shear a sheep with shears -> global target "mobs_mc:sheep" or by wool color:
+             "mobs_mc:sheep_white", "mobs_mc:sheep_pink", "mobs_mc:sheep_blue", etc.
+Dye        : Dye leather armor -> target: "any" or armor item name.
+VTrade     : Complete a trade with a villager -> target: "any".
+Collect    : Harvest honey, compost, or sweet berries:
+             "mcl_beehives:beehive", "mcl_composter:composter", "mcl_farming:sweet_berry_bush_3".
+StripLogs  : Strip a log using an axe (e.g., "mcl_trees:stripped_oak").
+
+4. PER-ACTION OPTIONS IN JOBS_DATA.LUA
+--------------------------------------------------------------------
+- xp        : Experience points gained (positive) or lost (negative).
+- money     : Money gained (positive) or fine deducted (negative).
+- min_level : (Optional) Minimum job level required to unlock this action.
+- exclusive : (Optional, true/false) If set to true, only players
+              holding this job (and meeting min_level) can perform
+              this action (dig node, craft item, use enchanting table, etc.).

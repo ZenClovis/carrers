@@ -1,0 +1,45 @@
+====================================================================
+PERMISSIONS AND PRIVILEGES - CARRERS MOD
+====================================================================
+
+1. PLAYER PRIVILEGES (DEFAULT)
+--------------------------------------------------------------------
+No special privilege is required for standard gameplay:
+- Using /carrers and its graphical interface (GUI).
+- Joining or leaving standard jobs (up to max_jobs_per_player).
+- Viewing personal stats, leaderboards, and job info.
+- Converting internal balance to the external server currency.
+- Interacting with [Carrers] signs.
+
+2. MODERATION PRIVILEGE: carrers_modo
+--------------------------------------------------------------------
+Intermediate privilege intended for server moderators.
+Grant moderator rights: /grant <player> carrers_modo
+
+Commands available with carrers_modo (mandatory reason + log):
+- /carrers modo freeze <player> <minutes> <reason>
+- /carrers modo removexp <player> <job> <amount> <reason>
+- /carrers modo takemoney <player> <amount> <reason>
+- /carrers modo topmoney
+
+3. ADMINISTRATION PRIVILEGE: carrers_admin
+--------------------------------------------------------------------
+Full administrative access to the mod in-game:
+- Access to the "Admin Config" tab in /carrers (when server is empty).
+- Viewing the Top 5 richest accounts in the GUI.
+- Executing all /carrers admin and /carrers modo commands.
+- Automatically granted in singleplayer mode.
+
+Grant admin rights: /grant <player> carrers_admin
+Revoke admin rights: /revoke <player> carrers_admin
+
+4. RESTRICTING A JOB TO A PRIVILEGE (E.G., VIP / SPECIAL JOB)
+--------------------------------------------------------------------
+In jobs_data.lua (or via Admin Config GUI), each job has an optional
+"permission" field. By default, it is set to nil (open to everyone).
+
+Example to restrict a job to the "vip" privilege:
+  permission = "vip",
+
+Players must hold this privilege (/grant <player> vip) to join the
+job via command, GUI, or sign.

@@ -1,0 +1,38 @@
+====================================================================
+GESTION DES TITRES COLORÉS DANS LE CHAT - MOD CARRERS
+====================================================================
+
+1. FONCTIONNEMENT POUR LES JOUEURS
+--------------------------------------------------------------------
+- Dès qu'un joueur exerce au moins un métier, son préfixe coloré
+  s'affiche automatiquement devant son pseudo dans le chat global.
+  Exemple : [Mineur Niv.12] <ZenClovis> Bonjour tout le monde !
+
+- Si le joueur exerce plusieurs métiers simultanément, il peut choisir
+  lequel afficher dans le chat :
+  1. Ouvrir le menu avec /carrers
+  2. Aller dans l'onglet "Mes Stats"
+  3. Cliquer sur le bouton "Définir titre chat" en face du métier voulu.
+
+- Si un joueur quitte le métier actuellement affiché comme titre, le
+  système bascule automatiquement sur un autre de ses métiers actifs
+  (ou retire le préfixe s'il n'a plus aucun métier).
+
+2. CONFIGURATION ADMINISTRATEUR (config.lua)
+--------------------------------------------------------------------
+Dans le fichier config.lua, section chat_titles :
+
+  chat_titles = {
+      enabled = true,          -- Mettre false pour désactiver les titres
+      format = "[%s] <%s> %s", -- Format : [Titre] <Pseudo> Message
+  },
+
+3. PERSONNALISATION DES COULEURS ET NOMS DE TITRES
+--------------------------------------------------------------------
+- En jeu (Admin) : Ouvrir /carrers -> onglet "Admin Config", saisir
+  l'ID du métier (ex: mineur) et la nouvelle couleur hexadécimale
+  (ex: #00FFAA), puis cliquer sur "Sauvegarder les réglages".
+
+- Dans jobs_data.lua : Chaque métier possède les champs suivants :
+  title = S("Mineur"),   -- Texte affiché dans le préfixe
+  color = "#55FFFF",     -- Couleur hexadécimale (#RRGGBB)

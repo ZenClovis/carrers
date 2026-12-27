@@ -1,0 +1,94 @@
+====================================================================
+COMMANDS GUIDE - CARRERS MOD
+====================================================================
+
+1. PLAYER COMMANDS
+--------------------------------------------------------------------
+/carrers
+  Opens the main graphical user interface (Jobs, Stats, Leaderboards).
+
+/carrers help
+  Displays a summary of available commands in chat.
+
+/carrers join <job>
+  Joins a job and grants its starter pack (first time only).
+  Example: /carrers join mineur
+
+/carrers leave <job>
+  Leaves an active job (keeps your bank balance).
+  Example: /carrers leave mineur
+
+/carrers info <job>
+  Displays the description, max level, starter pack, and detailed
+  rewards (XP, money, required level) for each action of the job.
+  Example: /carrers info mineur
+
+/carrers stats
+  Directly opens the "My Stats" tab and the currency converter.
+
+/carrers top [job]
+  Opens the Top 10 player leaderboard for the specified job.
+  Example: /carrers top chasseur
+
+/carrers convert <amount>
+  Converts the specified amount (in internal Carrers currency) into the
+  configured external currency (e.g., Emerald Bank, Currency, Items).
+  Example: /carrers convert 500
+
+Default Job IDs:
+  mineur, bucheron, terrassier, fermier, chasseur, pecheur,
+  forgeron, enchanteur, alchimiste, constructeur, artisan, explorateur
+
+--------------------------------------------------------------------
+2. MODERATOR COMMANDS (Privilege: carrers_modo or carrers_admin)
+--------------------------------------------------------------------
+/carrers modo removexp <player> <job> <amount> <reason>
+  Removes XP from a player (reason required, logged in debug.txt).
+  Example: /carrers modo removexp ZenClovis mineur 150 Rule violation
+
+/carrers modo freeze <player> <minutes> <reason>
+  Freezes a player's XP and money gains for X minutes (0 to unfreeze).
+  Reason required and logged in debug.txt.
+  Example: /carrers modo freeze ZenClovis 30 Abuse
+
+/carrers modo takemoney <player> <amount> <reason>
+  Deducts money from a player's Carrers account (reason required, logged).
+  Example: /carrers modo takemoney ZenClovis 100 Fine
+
+/carrers modo topmoney
+  Displays the full list of players ranked by descending balance in chat.
+
+--------------------------------------------------------------------
+3. ADMINISTRATOR COMMANDS (Privilege: carrers_admin)
+--------------------------------------------------------------------
+/carrers admin
+  Opens the "Admin Config" tab and the top account balances.
+
+/carrers admin setreward <job> <Action> <node/item> <xp> <money>
+  Updates or adds a reward (or penalty) for a specific action.
+  Requires the server to have no other players online.
+  Example: /carrers admin setreward mineur Break mcl_core:stone 2 1
+
+/carrers admin addxp <player> <job> <amount>
+  Adds XP points to a player (with automatic level-up).
+  Example: /carrers admin addxp ZenClovis mineur 500
+
+/carrers admin setlevel <player> <job> <level>
+  Sets a player's exact job level (resets current XP to 0).
+  Example: /carrers admin setlevel ZenClovis mineur 25
+
+/carrers admin setxpcurve <job> fixed <amount>
+  Sets a fixed XP requirement per level for the job (server must be empty).
+  Example: /carrers admin setxpcurve bucheron fixed 200
+
+/carrers admin setxpcurve <job> formula <base> <exponent>
+  Sets an exponential XP formula: base * (level ^ exponent).
+  Example: /carrers admin setxpcurve mineur formula 120 1.4
+
+/carrers admin givemoney <player> <amount> <reason>
+  Adds money to a player's Carrers account (reason required, logged).
+  Example: /carrers admin givemoney ZenClovis 250 Event reward
+
+/carrers admin resetpack <player> <job|all>
+  Resets a player's starter pack claim status for one or all jobs.
+  Example: /carrers admin resetpack ZenClovis mineur

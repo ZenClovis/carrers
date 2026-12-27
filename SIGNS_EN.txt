@@ -1,0 +1,41 @@
+====================================================================
+INTERACTIVE SIGNS GUIDE - CARRERS MOD
+====================================================================
+
+Compatible with all Mineclonia and VoxeLibre signs.
+Activated via RIGHT-CLICK (or left-click in survival mode).
+Once configured with [Carrers], right-clicking executes the action
+without reopening the sign text editor.
+
+1. GENERAL FORMAT (3 LINES)
+--------------------------------------------------------------------
+Line 1: [Carrers]
+Line 2: <action>
+Line 3: <job_id> (depending on the action)
+
+(Uppercase/lowercase does not matter).
+
+2. SIGN EXAMPLES
+--------------------------------------------------------------------
+A. Join a job:
+   Line 1: [Carrers]
+   Line 2: join
+   Line 3: mineur
+
+B. Leave a job:
+   Line 1: [Carrers]
+   Line 2: leave
+   Line 3: mineur
+
+C. Open the Top 10 leaderboard for a job:
+   Line 1: [Carrers]
+   Line 2: top
+   Line 3: chasseur
+
+D. Open personal stats and currency converter:
+   Line 1: [Carrers]
+   Line 2: stats
+
+E. Open the main jobs menu:
+   Line 1: [Carrers]
+   Line 2: menu
