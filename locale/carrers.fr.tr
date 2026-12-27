@@ -34,7 +34,7 @@ TITRE CHAT=TITRE CHAT
 Niv. @1=Niv. @1
 Définir titre=Définir Titre
 Titre actif=Titre Actif
-Taux : @1 @2 = 1 unité (Minimum requis : @3 @4)=Taux : @1 @2 = 1 unité (Minimum requis : @3 @4)
+Taux : @1 @2 -> 1 unité (Minimum requis : @3 @4)=Taux : @1 @2 -> 1 unité (Minimum requis : @3 @4)
 Solde : @1 @2=Solde : @1 @2
 Métiers=Métiers
 Mes Stats=Mes Stats
