@@ -1,6 +1,7 @@
 # Carrers — Système de Métiers & Économie pour Luanti / Jobs & Economy System
 *🇬🇧 English version below — Version anglaise plus bas*
-[![État de la traduction](https://weblate.org)](https://weblate.org)
+
+[![État des traductions](https://weblate.org)](https://weblate.org)
 ---
 
 ## 🇫🇷 Français
