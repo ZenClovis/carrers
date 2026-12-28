@@ -1,0 +1,336 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: carrers\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 09:56+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "All-in-one jobs, leveling, and economy system inspired by Jobs Reborn (Mineclonia & VoxeLibre compatible)."
+msgstr ""
+
+msgid "Permet de gérer et configurer les métiers en jeu"
+msgstr ""
+
+msgid "Permet de modérer les joueurs sur Carrers (freeze, takemoney, removexp, topmoney)"
+msgstr ""
+
+msgid "Mineur"
+msgstr ""
+
+msgid "Bûcheron"
+msgstr ""
+
+msgid "Terrassier"
+msgstr ""
+
+msgid "Fermier"
+msgstr ""
+
+msgid "Chasseur"
+msgstr ""
+
+msgid "Pêcheur"
+msgstr ""
+
+msgid "Forgeron"
+msgstr ""
+
+msgid "Enchanteur"
+msgstr ""
+
+msgid "Alchimiste"
+msgstr ""
+
+msgid "Constructeur"
+msgstr ""
+
+msgid "Artisan"
+msgstr ""
+
+msgid "Explorateur"
+msgstr ""
+
+msgid "Gagne de l'expérience et de l'argent en extrayant pierres et minerais."
+msgstr ""
+
+msgid "Coupe du bois, écorce des bûches et entretient les forêts."
+msgstr ""
+
+msgid "Excave la terre, le sable, le gravier et l'argile."
+msgstr ""
+
+msgid "Cultive les champs, élève les animaux et récolte miel ou baies."
+msgstr ""
+
+msgid "Traque les créatures hostiles et apprivoise les animaux."
+msgstr ""
+
+msgid "Pêche des poissons et trésors aquatiques."
+msgstr ""
+
+msgid "Fond les minerais, forge armes et armures et répare l'équipement."
+msgstr ""
+
+msgid "Imprègne les armes, outils et livres de magie."
+msgstr ""
+
+msgid "Prépare des potions et élixirs sur l'alambic."
+msgstr ""
+
+msgid "Bâtit des structures en posant des matériaux élaborés."
+msgstr ""
+
+msgid "Fabrique des objets, cuisine, teint les armures et commerce avec les villageois."
+msgstr ""
+
+msgid "Découvre de nouveaux territoires inexplorés sur la carte."
+msgstr ""
+
+msgid "Carrers - Gestion des Métiers"
+msgstr ""
+
+msgid "MÉTIER"
+msgstr ""
+
+msgid "NIVEAU"
+msgstr ""
+
+msgid "PROGRESSION XP"
+msgstr ""
+
+msgid "TITRE CHAT"
+msgstr ""
+
+msgid "Niv. @1"
+msgstr ""
+
+msgid "Définir titre"
+msgstr ""
+
+msgid "Titre actif"
+msgstr ""
+
+msgid "Taux : @1 @2 -> 1 unité (Minimum requis : @3 @4)"
+msgstr ""
+
+msgid "Solde : @1 @2"
+msgstr ""
+
+msgid "Métiers"
+msgstr ""
+
+msgid "Mes Stats"
+msgstr ""
+
+msgid "Classements"
+msgstr ""
+
+msgid "Admin Config"
+msgstr ""
+
+msgid "Quitter"
+msgstr ""
+
+msgid "Rejoindre"
+msgstr ""
+
+msgid "Vous avez rejoint le métier :"
+msgstr ""
+
+msgid "Vous avez quitté le métier : @1."
+msgstr ""
+
+msgid "Vous exercez déjà ce métier :"
+msgstr ""
+
+msgid "Vous n'exercez pas ce métier."
+msgstr ""
+
+msgid "Limite atteinte (@1 métiers maximum)."
+msgstr ""
+
+msgid "Pack de démarrage reçu pour :"
+msgstr ""
+
+msgid "[BLOQUÉ] Progression gelée pendant encore ~@1 min."
+msgstr ""
+
+msgid "Vos métiers actifs :"
+msgstr ""
+
+msgid "Niveau @1 (XP : @2 / @3)"
+msgstr ""
+
+msgid "Définir titre chat"
+msgstr ""
+
+msgid "Top 10 - @1 :"
+msgstr ""
+
+msgid "#@1 - @2 (Niveau @3 - @4 XP)"
+msgstr ""
+
+msgid "Niveau Max"
+msgstr ""
+
+msgid "Couleur Hex"
+msgstr ""
+
+msgid "Sauvegarder les réglages"
+msgstr ""
+
+msgid "Réinitialiser par défaut"
+msgstr ""
+
+msgid "Titre actif mis à jour !"
+msgstr ""
+
+msgid "Configuration du métier @1 sauvegardée."
+msgstr ""
+
+msgid "Tous les métiers ont été réinitialisés."
+msgstr ""
+
+msgid "Convertir mon solde"
+msgstr ""
+
+msgid "Convertir ce montant"
+msgstr ""
+
+msgid "Tout convertir"
+msgstr ""
+
+msgid "Solde insuffisant"
+msgstr ""
+
+msgid "Classement des comptes (Top 10) :"
+msgstr ""
+
+msgid "Classement des comptes (Top 5) :"
+msgstr ""
+
+msgid "#@1 - @2 : @3 @4"
+msgstr ""
+
+msgid "Aucun compte joueur enregistré."
+msgstr ""
+
+msgid "Précisez un métier valide. Exemple : /carrers info mineur"
+msgstr ""
+
+msgid "Pack de démarrage : @1"
+msgstr ""
+
+msgid " (Niv. @1+)"
+msgstr ""
+
+msgid "[Exclusif]"
+msgstr ""
+
+msgid "Action de pancarte invalide : @1"
+msgstr ""
+
+msgid "Métier inconnu : @1"
+msgstr ""
+
+msgid "Vous n'avez pas la permission pour ce métier."
+msgstr ""
+
+msgid "Commandes principales du système de métiers Carrers"
+msgstr ""
+
+msgid "Aide Carrers : /carrers (GUI), /carrers join <métier>, /carrers leave <métier>, /carrers info <métier>, /carrers stats, /carrers top <métier>, /carrers convert <montant>"
+msgstr ""
+
+msgid "Commande invalide. Tapez /carrers help."
+msgstr ""
+
+msgid "Vous n'avez pas la permission d'utiliser les commandes de modération."
+msgstr ""
+
+msgid "Motif obligatoire. Exemple : /carrers modo removexp @1 @2 @3 <motif>"
+msgstr ""
+
+msgid "[Carrers] @1 XP retirés en @2 (Motif : @3)."
+msgstr ""
+
+msgid "Motif obligatoire. Exemple : /carrers modo freeze @1 @2 <motif>"
+msgstr ""
+
+msgid "[Carrers] Votre progression a été débloquée (Motif : @1)."
+msgstr ""
+
+msgid "[Carrers] Votre progression est bloquée pendant @1 min (Motif : @2)."
+msgstr ""
+
+msgid "Motif obligatoire. Exemple : /carrers modo takemoney @1 @2 <motif>"
+msgstr ""
+
+msgid "Amende enregistrée pour @1 (-@2 @3). Nouveau solde : @4 @5."
+msgstr ""
+
+msgid "Action réservée aux administrateurs (privilège carrers_admin requis)."
+msgstr ""
+
+msgid "Motif obligatoire. Exemple : /carrers admin givemoney @1 @2 <motif>"
+msgstr ""
+
+msgid "Transaction enregistrée pour @1 (+@2 @3). Nouveau solde : @4 @5."
+msgstr ""
+
+msgid "[ÉDITION VERROUILLÉE] @1 joueur(s) connecté(s). Attendez que le serveur soit vide pour modifier les métiers."
+msgstr ""
+
+msgid "Édition du métier : @1 (ID: @2)"
+msgstr ""
+
+msgid "Permission (optionnel)"
+msgstr ""
+
+msgid "XP Mode (fixed/formula)"
+msgstr ""
+
+msgid "XP Base ou Fixe"
+msgstr ""
+
+msgid "Exposant (si formula)"
+msgstr ""
+
+msgid "Pack (items séparés par ,)"
+msgstr ""
+
+msgid "ID : @1"
+msgstr ""
+
+msgid "Action annulée : d'autres joueurs sont connectés."
+msgstr ""
+
+msgid "[Carrers] @1 est passé niveau @2 dans le métier :"
+msgstr ""
+
+msgid "NIVEAU SUPÉRIEUR (Niv. @1)"
+msgstr ""
+
+msgid "[Carrers] Bonus de niveau : +@1 @2 (Nouveau solde : @3 @4)"
+msgstr ""
+
+msgid "[Carrers] Action réservée au métier :"
+msgstr ""
+
+msgid "[Carrers] Niveau insuffisant : disponible au niveau @1 pour le métier :"
+msgstr ""
+
+msgid "[Carrers] Action réservée au niveau @1 du métier :"
+msgstr ""
