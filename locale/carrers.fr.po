@@ -1,0 +1,336 @@
+# French translations for carrers package.
+# Copyright (C) 2026 ZenClovis
+# This file is distributed under the same license as the carrers package.
+# ZenClovis, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: carrers\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 09:56+0100\n"
+"PO-Revision-Date: 2026-12-28 10:10+0100\n"
+"Last-Translator: ZenClovis\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "All-in-one jobs, leveling, and economy system inspired by Jobs Reborn (Mineclonia & VoxeLibre compatible)."
+msgstr "All-in-one jobs, leveling, and economy system inspired by Jobs Reborn (Mineclonia & VoxeLibre compatible)."
+
+msgid "Permet de gérer et configurer les métiers en jeu"
+msgstr "Permet de gérer et configurer les métiers en jeu"
+
+msgid "Permet de modérer les joueurs sur Carrers (freeze, takemoney, removexp, topmoney)"
+msgstr "Permet de modérer les joueurs sur Carrers (freeze, takemoney, removexp, topmoney)"
+
+msgid "Mineur"
+msgstr "Mineur"
+
+msgid "Bûcheron"
+msgstr "Bûcheron"
+
+msgid "Terrassier"
+msgstr "Terrassier"
+
+msgid "Fermier"
+msgstr "Fermier"
+
+msgid "Chasseur"
+msgstr "Chasseur"
+
+msgid "Pêcheur"
+msgstr "Pêcheur"
+
+msgid "Forgeron"
+msgstr "Forgeron"
+
+msgid "Enchanteur"
+msgstr "Enchanteur"
+
+msgid "Alchimiste"
+msgstr "Alchimiste"
+
+msgid "Constructeur"
+msgstr "Constructeur"
+
+msgid "Artisan"
+msgstr "Artisan"
+
+msgid "Explorateur"
+msgstr "Explorateur"
+
+msgid "Gagne de l'expérience et de l'argent en extrayant pierres et minerais."
+msgstr "Gagne de l'expérience et de l'argent en extrayant pierres et minerais."
+
+msgid "Coupe du bois, écorce des bûches et entretient les forêts."
+msgstr "Coupe du bois, écorce des bûches et entretient les forêts."
+
+msgid "Excave la terre, le sable, le gravier et l'argile."
+msgstr "Excave la terre, le sable, le gravier et l'argile."
+
+msgid "Cultive les champs, élève les animaux et récolte miel ou baies."
+msgstr "Cultive les champs, élève les animaux et récolte miel ou baies."
+
+msgid "Traque les créatures hostiles et apprivoise les animaux."
+msgstr "Traque les créatures hostiles et apprivoise les animaux."
+
+msgid "Pêche des poissons et trésors aquatiques."
+msgstr "Pêche des poissons et trésors aquatiques."
+
+msgid "Fond les minerais, forge armes et armures et répare l'équipement."
+msgstr "Fond les minerais, forge armes et armures et répare l'équipement."
+
+msgid "Imprègne les armes, outils et livres de magie."
+msgstr "Imprègne les armes, outils et livres de magie."
+
+msgid "Prépare des potions et élixirs sur l'alambic."
+msgstr "Prépare des potions et élixirs sur l'alambic."
+
+msgid "Bâtit des structures en posant des matériaux élaborés."
+msgstr "Bâtit des structures en posant des matériaux élaborés."
+
+msgid "Fabrique des objets, cuisine, teint les armures et commerce avec les villageois."
+msgstr "Fabrique des objets, cuisine, teint les armures et commerce avec les villageois."
+
+msgid "Découvre de nouveaux territoires inexplorés sur la carte."
+msgstr "Découvre de nouveaux territoires inexplorés sur la carte."
+
+msgid "Carrers - Gestion des Métiers"
+msgstr "Carrers - Gestion des Métiers"
+
+msgid "MÉTIER"
+msgstr "MÉTIER"
+
+msgid "NIVEAU"
+msgstr "NIVEAU"
+
+msgid "PROGRESSION XP"
+msgstr "PROGRESSION XP"
+
+msgid "TITRE CHAT"
+msgstr "TITRE CHAT"
+
+msgid "Niv. @1"
+msgstr "Niv. @1"
+
+msgid "Définir titre"
+msgstr "Définir titre"
+
+msgid "Titre actif"
+msgstr "Titre actif"
+
+msgid "Taux : @1 @2 -> 1 unité (Minimum requis : @3 @4)"
+msgstr "Taux : @1 @2 -> 1 unité (Minimum requis : @3 @4)"
+
+msgid "Solde : @1 @2"
+msgstr "Solde : @1 @2"
+
+msgid "Métiers"
+msgstr "Métiers"
+
+msgid "Mes Stats"
+msgstr "Mes Stats"
+
+msgid "Classements"
+msgstr "Classements"
+
+msgid "Admin Config"
+msgstr "Admin Config"
+
+msgid "Quitter"
+msgstr "Quitter"
+
+msgid "Rejoindre"
+msgstr "Rejoindre"
+
+msgid "Vous avez rejoint le métier :"
+msgstr "Vous avez rejoint le métier :"
+
+msgid "Vous avez quitté le métier : @1."
+msgstr "Vous avez quitté le métier : @1."
+
+msgid "Vous exercez déjà ce métier :"
+msgstr "Vous exercez déjà ce métier :"
+
+msgid "Vous n'exercez pas ce métier."
+msgstr "Vous n'exercez pas ce métier."
+
+msgid "Limite atteinte (@1 métiers maximum)."
+msgstr "Limite atteinte (@1 métiers maximum)."
+
+msgid "Pack de démarrage reçu pour :"
+msgstr "Pack de démarrage reçu pour :"
+
+msgid "[BLOQUÉ] Progression gelée pendant encore ~@1 min."
+msgstr "[BLOQUÉ] Progression gelée pendant encore ~@1 min."
+
+msgid "Vos métiers actifs :"
+msgstr "Vos métiers actifs :"
+
+msgid "Niveau @1 (XP : @2 / @3)"
+msgstr "Niveau @1 (XP : @2 / @3)"
+
+msgid "Définir titre chat"
+msgstr "Définir titre chat"
+
+msgid "Top 10 - @1 :"
+msgstr "Top 10 - @1 :"
+
+msgid "#@1 - @2 (Niveau @3 - @4 XP)"
+msgstr "#@1 - @2 (Niveau @3 - @4 XP)"
+
+msgid "Niveau Max"
+msgstr "Niveau Max"
+
+msgid "Couleur Hex"
+msgstr "Couleur Hex"
+
+msgid "Sauvegarder les réglages"
+msgstr "Sauvegarder les réglages"
+
+msgid "Réinitialiser par défaut"
+msgstr "Réinitialiser par défaut"
+
+msgid "Titre actif mis à jour !"
+msgstr "Titre actif mis à jour !"
+
+msgid "Configuration du métier @1 sauvegardée."
+msgstr "Configuration du métier @1 sauvegardée."
+
+msgid "Tous les métiers ont été réinitialisés."
+msgstr "Tous les métiers ont été réinitialisés."
+
+msgid "Convertir mon solde"
+msgstr "Convertir mon solde"
+
+msgid "Convertir ce montant"
+msgstr "Convertir ce montant"
+
+msgid "Tout convertir"
+msgstr "Tout convertir"
+
+msgid "Solde insuffisant"
+msgstr "Solde insuffisant"
+
+msgid "Classement des comptes (Top 10) :"
+msgstr "Classement des comptes (Top 10) :"
+
+msgid "Classement des comptes (Top 5) :"
+msgstr "Classement des comptes (Top 5) :"
+
+msgid "#@1 - @2 : @3 @4"
+msgstr "#@1 - @2 : @3 @4"
+
+msgid "Aucun compte joueur enregistré."
+msgstr "Aucun compte joueur enregistré."
+
+msgid "Précisez un métier valide. Exemple : /carrers info mineur"
+msgstr "Précisez un métier valide. Exemple : /carrers info mineur"
+
+msgid "Pack de démarrage : @1"
+msgstr "Pack de démarrage : @1"
+
+msgid " (Niv. @1+)"
+msgstr " (Niv. @1+)"
+
+msgid "[Exclusif]"
+msgstr "[Exclusif]"
+
+msgid "Action de pancarte invalide : @1"
+msgstr "Action de pancarte invalide : @1"
+
+msgid "Métier inconnu : @1"
+msgstr "Métier inconnu : @1"
+
+msgid "Vous n'avez pas la permission pour ce métier."
+msgstr "Vous n'avez pas la permission pour ce métier."
+
+msgid "Commandes principales du système de métiers Carrers"
+msgstr "Commandes principales du système de métiers Carrers"
+
+msgid "Aide Carrers : /carrers (GUI), /carrers join <métier>, /carrers leave <métier>, /carrers info <métier>, /carrers stats, /carrers top <métier>, /carrers convert <montant>"
+msgstr "Aide Carrers : /carrers (GUI), /carrers join <métier>, /carrers leave <métier>, /carrers info <métier>, /carrers stats, /carrers top <métier>, /carrers convert <montant>"
+
+msgid "Commande invalide. Tapez /carrers help."
+msgstr "Commande invalide. Tapez /carrers help."
+
+msgid "Vous n'avez pas la permission d'utiliser les commandes de modération."
+msgstr "Vous n'avez pas la permission d'utiliser les commandes de modération."
+
+msgid "Motif obligatoire. Exemple : /carrers modo removexp @1 @2 @3 <motif>"
+msgstr "Motif obligatoire. Exemple : /carrers modo removexp @1 @2 @3 <motif>"
+
+msgid "[Carrers] @1 XP retirés en @2 (Motif : @3)."
+msgstr "[Carrers] @1 XP retirés en @2 (Motif : @3)."
+
+msgid "Motif obligatoire. Exemple : /carrers modo freeze @1 @2 <motif>"
+msgstr "Motif obligatoire. Exemple : /carrers modo freeze @1 @2 <motif>"
+
+msgid "[Carrers] Votre progression a été débloquée (Motif : @1)."
+msgstr "[Carrers] Votre progression a été débloquée (Motif : @1)."
+
+msgid "[Carrers] Votre progression est bloquée pendant @1 min (Motif : @2)."
+msgstr "[Carrers] Votre progression est bloquée pendant @1 min (Motif : @2)."
+
+msgid "Motif obligatoire. Exemple : /carrers modo takemoney @1 @2 <motif>"
+msgstr "Motif obligatoire. Exemple : /carrers modo takemoney @1 @2 <motif>"
+
+msgid "Amende enregistrée pour @1 (-@2 @3). Nouveau solde : @4 @5."
+msgstr "Amende enregistrée pour @1 (-@2 @3). Nouveau solde : @4 @5."
+
+msgid "Action réservée aux administrateurs (privilège carrers_admin requis)."
+msgstr "Action réservée aux administrateurs (privilège carrers_admin requis)."
+
+msgid "Motif obligatoire. Exemple : /carrers admin givemoney @1 @2 <motif>"
+msgstr "Motif obligatoire. Exemple : /carrers admin givemoney @1 @2 <motif>"
+
+msgid "Transaction enregistrée pour @1 (+@2 @3). Nouveau solde : @4 @5."
+msgstr "Transaction enregistrée pour @1 (+@2 @3). Nouveau solde : @4 @5."
+
+msgid "[ÉDITION VERROUILLÉE] @1 joueur(s) connecté(s). Attendez que le serveur soit vide pour modifier les métiers."
+msgstr "[ÉDITION VERROUILLÉE] @1 joueur(s) connecté(s). Attendez que le serveur soit vide pour modifier les métiers."
+
+msgid "Édition du métier : @1 (ID: @2)"
+msgstr "Édition du métier : @1 (ID: @2)"
+
+msgid "Permission (optionnel)"
+msgstr "Permission (optionnel)"
+
+msgid "XP Mode (fixed/formula)"
+msgstr "XP Mode (fixed/formula)"
+
+msgid "XP Base ou Fixe"
+msgstr "XP Base ou Fixe"
+
+msgid "Exposant (si formula)"
+msgstr "Exposant (si formula)"
+
+msgid "Pack (items séparés par ,)"
+msgstr "Pack (items séparés par ,)"
+
+msgid "ID : @1"
+msgstr "ID : @1"
+
+msgid "Action annulée : d'autres joueurs sont connectés."
+msgstr "Action annulée : d'autres joueurs sont connectés."
+
+msgid "[Carrers] @1 est passé niveau @2 dans le métier :"
+msgstr "[Carrers] @1 est passé niveau @2 dans le métier :"
+
+msgid "NIVEAU SUPÉRIEUR (Niv. @1)"
+msgstr "NIVEAU SUPÉRIEUR (Niv. @1)"
+
+msgid "[Carrers] Bonus de niveau : +@1 @2 (Nouveau solde : @3 @4)"
+msgstr "[Carrers] Bonus de niveau : +@1 @2 (Nouveau solde : @3 @4)"
+
+msgid "[Carrers] Action réservée au métier :"
+msgstr "[Carrers] Action réservée au métier :"
+
+msgid "[Carrers] Niveau insuffisant : disponible au niveau @1 pour le métier :"
+msgstr "[Carrers] Niveau insuffisant : disponible au niveau @1 pour le métier :"
+
+msgid "[Carrers] Action réservée au niveau @1 du métier :"
+msgstr "[Carrers] Action réservée au niveau @1 du métier :"

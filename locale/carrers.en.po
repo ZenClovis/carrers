@@ -1,0 +1,336 @@
+# English translations for carrers package.
+# Copyright (C) 2026 ZenClovis
+# This file is distributed under the same license as the carrers package.
+# ZenClovis, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: carrers\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 09:56+0100\n"
+"PO-Revision-Date: 2026-12-28 09:56+0100\n"
+"Last-Translator: ZenClovis\n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "All-in-one jobs, leveling, and economy system inspired by Jobs Reborn (Mineclonia & VoxeLibre compatible)."
+msgstr "All-in-one jobs, leveling, and economy system inspired by Jobs Reborn (Mineclonia & VoxeLibre compatible)."
+
+msgid "Permet de gérer et configurer les métiers en jeu"
+msgstr "Allows managing and configuring jobs in-game"
+
+msgid "Permet de modérer les joueurs sur Carrers (freeze, takemoney, removexp, topmoney)"
+msgstr "Allows moderating players on Carrers (freeze, takemoney, removexp, topmoney)"
+
+msgid "Mineur"
+msgstr "Miner"
+
+msgid "Bûcheron"
+msgstr "Woodcutter"
+
+msgid "Terrassier"
+msgstr "Digger"
+
+msgid "Fermier"
+msgstr "Farmer"
+
+msgid "Chasseur"
+msgstr "Hunter"
+
+msgid "Pêcheur"
+msgstr "Fisherman"
+
+msgid "Forgeron"
+msgstr "Blacksmith"
+
+msgid "Enchanteur"
+msgstr "Enchanter"
+
+msgid "Alchimiste"
+msgstr "Alchemist"
+
+msgid "Constructeur"
+msgstr "Builder"
+
+msgid "Artisan"
+msgstr "Crafter"
+
+msgid "Explorateur"
+msgstr "Explorer"
+
+msgid "Gagne de l'expérience et de l'argent en extrayant pierres et minerais."
+msgstr "Earns experience and money by mining stones and ores."
+
+msgid "Coupe du bois, écorce des bûches et entretient les forêts."
+msgstr "Cuts wood, strips logs, and maintains forests."
+
+msgid "Excave la terre, le sable, le gravier et l'argile."
+msgstr "Excavates dirt, sand, gravel, and clay."
+
+msgid "Cultive les champs, élève les animaux et récolte miel ou baies."
+msgstr "Farms crops, breeds animals, and harvests honey or berries."
+
+msgid "Traque les créatures hostiles et apprivoise les animaux."
+msgstr "Hunts hostile creatures and tames animals."
+
+msgid "Pêche des poissons et trésors aquatiques."
+msgstr "Catches fish and aquatic treasures."
+
+msgid "Fond les minerais, forge armes et armures et répare l'équipement."
+msgstr "Smelts ores, forges weapons and armor, and repairs gear."
+
+msgid "Imprègne les armes, outils et livres de magie."
+msgstr "Imbues weapons, tools, and books with magic."
+
+msgid "Prépare des potions et élixirs sur l'alambic."
+msgstr "Brews potions and elixirs on the brewing stand."
+
+msgid "Bâtit des structures en posant des matériaux élaborés."
+msgstr "Builds structures by placing crafted materials."
+
+msgid "Fabrique des objets, cuisine, teint les armures et commerce avec les villageois."
+msgstr "Crafts items, cooks, dyes armor, and trades with villagers."
+
+msgid "Découvre de nouveaux territoires inexplorés sur la carte."
+msgstr "Discovers new unexplored territories on the map."
+
+msgid "Carrers - Gestion des Métiers"
+msgstr "Carrers - Job Management"
+
+msgid "MÉTIER"
+msgstr "JOB"
+
+msgid "NIVEAU"
+msgstr "LEVEL"
+
+msgid "PROGRESSION XP"
+msgstr "XP PROGRESS"
+
+msgid "TITRE CHAT"
+msgstr "CHAT TITLE"
+
+msgid "Niv. @1"
+msgstr "Lv. @1"
+
+msgid "Définir titre"
+msgstr "Set Title"
+
+msgid "Titre actif"
+msgstr "Active Title"
+
+msgid "Taux : @1 @2 -> 1 unité (Minimum requis : @3 @4)"
+msgstr "Rate: @1 @2 -> 1 unit (Minimum required: @3 @4)"
+
+msgid "Solde : @1 @2"
+msgstr "Balance: @1 @2"
+
+msgid "Métiers"
+msgstr "Jobs"
+
+msgid "Mes Stats"
+msgstr "My Stats"
+
+msgid "Classements"
+msgstr "Leaderboards"
+
+msgid "Admin Config"
+msgstr "Admin Config"
+
+msgid "Quitter"
+msgstr "Leave"
+
+msgid "Rejoindre"
+msgstr "Join"
+
+msgid "Vous avez rejoint le métier :"
+msgstr "You joined the job:"
+
+msgid "Vous avez quitté le métier : @1."
+msgstr "You left the job: @1."
+
+msgid "Vous exercez déjà ce métier :"
+msgstr "You already have this job:"
+
+msgid "Vous n'exercez pas ce métier."
+msgstr "You do not have this job."
+
+msgid "Limite atteinte (@1 métiers maximum)."
+msgstr "Limit reached (@1 jobs maximum)."
+
+msgid "Pack de démarrage reçu pour :"
+msgstr "Starter pack received for:"
+
+msgid "[BLOQUÉ] Progression gelée pendant encore ~@1 min."
+msgstr "[FROZEN] Progression frozen for ~@1 more min."
+
+msgid "Vos métiers actifs :"
+msgstr "Your active jobs:"
+
+msgid "Niveau @1 (XP : @2 / @3)"
+msgstr "Level @1 (XP: @2 / @3)"
+
+msgid "Définir titre chat"
+msgstr "Set chat title"
+
+msgid "Top 10 - @1 :"
+msgstr "Top 10 - @1:"
+
+msgid "#@1 - @2 (Niveau @3 - @4 XP)"
+msgstr "#@1 - @2 (Level @3 - @4 XP)"
+
+msgid "Niveau Max"
+msgstr "Max Level"
+
+msgid "Couleur Hex"
+msgstr "Hex Color"
+
+msgid "Sauvegarder les réglages"
+msgstr "Save settings"
+
+msgid "Réinitialiser par défaut"
+msgstr "Reset to default"
+
+msgid "Titre actif mis à jour !"
+msgstr "Active title updated!"
+
+msgid "Configuration du métier @1 sauvegardée."
+msgstr "Configuration for job @1 saved."
+
+msgid "Tous les métiers ont été réinitialisés."
+msgstr "All jobs have been reset."
+
+msgid "Convertir mon solde"
+msgstr "Convert my balance"
+
+msgid "Convertir ce montant"
+msgstr "Convert this amount"
+
+msgid "Tout convertir"
+msgstr "Convert all"
+
+msgid "Solde insuffisant"
+msgstr "Insufficient balance"
+
+msgid "Classement des comptes (Top 10) :"
+msgstr "Account Leaderboard (Top 10):"
+
+msgid "Classement des comptes (Top 5) :"
+msgstr "Account Leaderboard (Top 5):"
+
+msgid "#@1 - @2 : @3 @4"
+msgstr "#@1 - @2: @3 @4"
+
+msgid "Aucun compte joueur enregistré."
+msgstr "No player accounts recorded."
+
+msgid "Précisez un métier valide. Exemple : /carrers info mineur"
+msgstr "Please specify a valid job. Example: /carrers info mineur"
+
+msgid "Pack de démarrage : @1"
+msgstr "Starter pack: @1"
+
+msgid " (Niv. @1+)"
+msgstr " (Lvl. @1+)"
+
+msgid "[Exclusif]"
+msgstr "[Exclusive]"
+
+msgid "Action de pancarte invalide : @1"
+msgstr "Invalid sign action: @1"
+
+msgid "Métier inconnu : @1"
+msgstr "Unknown job: @1"
+
+msgid "Vous n'avez pas la permission pour ce métier."
+msgstr "You do not have permission for this job."
+
+msgid "Commandes principales du système de métiers Carrers"
+msgstr "Main commands for the Carrers job system"
+
+msgid "Aide Carrers : /carrers (GUI), /carrers join <métier>, /carrers leave <métier>, /carrers info <métier>, /carrers stats, /carrers top <métier>, /carrers convert <montant>"
+msgstr "Carrers Help: /carrers (GUI), /carrers join <job>, /carrers leave <job>, /carrers info <job>, /carrers stats, /carrers top <job>, /carrers convert <amount>"
+
+msgid "Commande invalide. Tapez /carrers help."
+msgstr "Invalid command. Type /carrers help."
+
+msgid "Vous n'avez pas la permission d'utiliser les commandes de modération."
+msgstr "You do not have permission to use moderation commands."
+
+msgid "Motif obligatoire. Exemple : /carrers modo removexp @1 @2 @3 <motif>"
+msgstr "Reason required. Example: /carrers modo removexp @1 @2 @3 <reason>"
+
+msgid "[Carrers] @1 XP retirés en @2 (Motif : @3)."
+msgstr "[Carrers] @1 XP removed in @2 (Reason: @3)."
+
+msgid "Motif obligatoire. Exemple : /carrers modo freeze @1 @2 <motif>"
+msgstr "Reason required. Example: /carrers modo freeze @1 @2 <reason>"
+
+msgid "[Carrers] Votre progression a été débloquée (Motif : @1)."
+msgstr "[Carrers] Your progression has been unfrozen (Reason: @1)."
+
+msgid "[Carrers] Votre progression est bloquée pendant @1 min (Motif : @2)."
+msgstr "[Carrers] Your progression is frozen for @1 min (Reason: @2)."
+
+msgid "Motif obligatoire. Exemple : /carrers modo takemoney @1 @2 <motif>"
+msgstr "Reason required. Example: /carrers modo takemoney @1 @2 <reason>"
+
+msgid "Amende enregistrée pour @1 (-@2 @3). Nouveau solde : @4 @5."
+msgstr "Fine recorded for @1 (-@2 @3). New balance: @4 @5."
+
+msgid "Action réservée aux administrateurs (privilège carrers_admin requis)."
+msgstr "Action reserved for administrators (carrers_admin privilege required)."
+
+msgid "Motif obligatoire. Exemple : /carrers admin givemoney @1 @2 <motif>"
+msgstr "Reason required. Example: /carrers admin givemoney @1 @2 <reason>"
+
+msgid "Transaction enregistrée pour @1 (+@2 @3). Nouveau solde : @4 @5."
+msgstr "Transaction recorded for @1 (+@2 @3). New balance: @4 @5."
+
+msgid "[ÉDITION VERROUILLÉE] @1 joueur(s) connecté(s). Attendez que le serveur soit vide pour modifier les métiers."
+msgstr "[EDIT LOCKED] @1 player(s) online. Wait until the server is empty to edit jobs."
+
+msgid "Édition du métier : @1 (ID: @2)"
+msgstr "Editing job: @1 (ID: @2)"
+
+msgid "Permission (optionnel)"
+msgstr "Permission (optional)"
+
+msgid "XP Mode (fixed/formula)"
+msgstr "XP Mode (fixed/formula)"
+
+msgid "XP Base ou Fixe"
+msgstr "Base or Fixed XP"
+
+msgid "Exposant (si formula)"
+msgstr "Exponent (if formula)"
+
+msgid "Pack (items séparés par ,)"
+msgstr "Starter pack (comma-separated items)"
+
+msgid "ID : @1"
+msgstr "ID: @1"
+
+msgid "Action annulée : d'autres joueurs sont connectés."
+msgstr "Action cancelled: other players are currently online."
+
+msgid "[Carrers] @1 est passé niveau @2 dans le métier :"
+msgstr "[Carrers] @1 reached level @2 in:"
+
+msgid "NIVEAU SUPÉRIEUR (Niv. @1)"
+msgstr "LEVEL UP (Lvl. @1)"
+
+msgid "[Carrers] Bonus de niveau : +@1 @2 (Nouveau solde : @3 @4)"
+msgstr "[Carrers] Level bonus: +@1 @2 (New balance: @3 @4)"
+
+msgid "[Carrers] Action réservée au métier :"
+msgstr "[Carrers] Action restricted to job:"
+
+msgid "[Carrers] Niveau insuffisant : disponible au niveau @1 pour le métier :"
+msgstr "[Carrers] Level too low: unlocked at level @1 for job:"
+
+msgid "[Carrers] Action réservée au niveau @1 du métier :"
+msgstr "[Carrers] Action restricted to level @1 of job:"
