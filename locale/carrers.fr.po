@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "All-in-one jobs, leveling, and economy system inspired by Jobs Reborn (Mineclonia & VoxeLibre compatible)."
-msgstr "All-in-one jobs, leveling, and economy system inspired by Jobs Reborn (Mineclonia & VoxeLibre compatible)."
+msgstr "Système tout-en-un de métiers, niveaux et économie inspiré de Jobs Reborn (compatible Mineclonia & VoxeLibre)."
 
 msgid "Permet de gérer et configurer les métiers en jeu"
 msgstr "Permet de gérer et configurer les métiers en jeu"
