@@ -164,7 +164,7 @@ function carrers.show_gui(player_name, tab, selected_job)
         local current_bal = carrers.economy.get_balance(player_name)
 
         table.insert(fs, "label[0.5,7.5;" ..
-            minetest.formspec_escape(S("Taux : @1 @2 = 1 unité (Minimum requis : @3 @4)", rate, sym, rate, sym)) .. "]")
+            minetest.formspec_escape(S("Taux : @1 @2 -> 1 unité (Minimum requis : @3 @4)", rate, sym, rate, sym)) .. "]")
 
         if current_bal >= rate then
             table.insert(fs, "field[0.5,8.05;2.2,0.7;convert_amount;;" .. rate .. "]")

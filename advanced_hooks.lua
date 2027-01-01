@@ -581,9 +581,10 @@ minetest.register_on_mods_loaded(function()
     -- =========================================================================
     -- 7. TNTBREAK (Destruction de blocs par TNT - Mineclonia & VoxeLibre)
     -- =========================================================================
-    if minetest.get_modpath("mcl_tnt") and mcl_tnt and mcl_tnt.ignite then
-        local orig_ignite = mcl_tnt.ignite
-        mcl_tnt.ignite = function(pos)
+    local mcl_tnt_mod = rawget(_G, "mcl_tnt")
+    if minetest.get_modpath("mcl_tnt") and mcl_tnt_mod and mcl_tnt_mod.ignite then
+        local orig_ignite = mcl_tnt_mod.ignite
+        mcl_tnt_mod.ignite = function(pos)
             local nearest_player = nil
             local min_dist = 8
             for _, p in ipairs(minetest.get_connected_players()) do
