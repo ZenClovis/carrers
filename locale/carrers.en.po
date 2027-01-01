@@ -334,3 +334,6 @@ msgstr "[Carrers] Level too low: unlocked at level @1 for job:"
 
 msgid "[Carrers] Action réservée au niveau @1 du métier :"
 msgstr "[Carrers] Action restricted to level @1 of job:"
+
+msgid "Vous n'avez encore rejoint aucun métier. Cliquez sur l'onglet « Métiers »."
+msgstr "You haven't joined any jobs yet. Click on the \"Jobs\" tab."

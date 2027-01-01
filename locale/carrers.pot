@@ -334,3 +334,6 @@ msgstr ""
 
 msgid "[Carrers] Action réservée au niveau @1 du métier :"
 msgstr ""
+
+msgid "Vous n'avez encore rejoint aucun métier. Cliquez sur l'onglet « Métiers »."
+msgstr ""
